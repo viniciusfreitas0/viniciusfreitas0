@@ -8,9 +8,7 @@ I hold a degree in Systems Analysis and Development and a postgraduate qualifica
 
 ## Selected projects
 
-The following repository names are proposed drafts in this portfolio package. Create or rename repositories only after reviewing their content; none has been published by this task.
-
-| Case | Focus | Draft repository |
+| Case | Focus | Repository |
 |---|---|---|
 | P1 · Maintenance Inventory | Stock, coverage, open orders, supplier lead time/OTIF, approval SLA and RLS | [`p1-maintenance-inventory`](https://github.com/viniciusfreitas0/p1-maintenance-inventory) |
 | P2 · Fleet Operations | Internal vs. external service, working-day capacity, branch routine and body/paint views | [`p2-fleet-operations`](https://github.com/viniciusfreitas0/p2-fleet-operations) |
@@ -19,7 +17,7 @@ The following repository names are proposed drafts in this portfolio package. Cr
 | P5 · Purchase Order Follow-up | Excel/Power Query workflow with latest updates, timelines and human-reviewed AI drafts | [`p5-purchase-order-follow-up`](https://github.com/viniciusfreitas0/p5-purchase-order-follow-up) |
 | P6–P11 · Toolbox | Demand management, branch check-in, lead-time analysis, data quality, scenarios and process mapping | [`data-analytics-toolbox`](https://github.com/viniciusfreitas0/data-analytics-toolbox) |
 
-**Portfolio site draft:** [`index.html`](https://viniciusfreitas0.github.io/) · planned Pages address: `https://viniciusfreitas0.github.io/` (not published).
+**Portfolio site:** [viniciusfreitas0.github.io](https://viniciusfreitas0.github.io/)
 
 ## Toolbox
 
@@ -31,7 +29,7 @@ The following repository names are proposed drafts in this portfolio package. Cr
 ## Contact
 
 - LinkedIn: [https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/](https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/)
-- Email: [EMAIL-TO-ADD]
+- Email: [viniciusfventura@gmail.com](mailto:viniciusfventura@gmail.com)
 
 ---
 
@@ -45,9 +43,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e tenho pós-graduação e
 
 ## Projetos selecionados
 
-Os nomes de repositório abaixo são propostas de rascunho neste pacote. Crie ou renomeie repositórios somente depois de revisar o conteúdo; nada foi publicado por esta tarefa.
-
-| Case | Foco | Repositório de rascunho |
+| Case | Foco | Repositório |
 |---|---|---|
 | P1 · Estoque de manutenção | Estoque, cobertura, pedidos em aberto, lead time/OTIF, SLA de aprovação e RLS | [`p1-maintenance-inventory`](https://github.com/viniciusfreitas0/p1-maintenance-inventory) |
 | P2 · Operações de frota | Serviço interno vs. externo, capacidade em dias úteis, rotina das filiais e funilaria/pintura | [`p2-fleet-operations`](https://github.com/viniciusfreitas0/p2-fleet-operations) |
@@ -56,7 +52,7 @@ Os nomes de repositório abaixo são propostas de rascunho neste pacote. Crie ou
 | P5 · Acompanhamento de pedidos | Fluxo Excel/Power Query com atualização mais recente, linha do tempo e rascunhos de IA revisados por pessoa | [`p5-purchase-order-follow-up`](https://github.com/viniciusfreitas0/p5-purchase-order-follow-up) |
 | P6–P11 · Toolbox | Gestão de demandas, check-in de filiais, lead time, qualidade, cenários e mapeamento de processos | [`data-analytics-toolbox`](https://github.com/viniciusfreitas0/data-analytics-toolbox) |
 
-**Rascunho do site:** [`index.html`](https://viniciusfreitas0.github.io/) · endereço planejado no Pages: `https://viniciusfreitas0.github.io/` (não publicado).
+**Site do portfólio:** [viniciusfreitas0.github.io](https://viniciusfreitas0.github.io/)
 
 ## Toolbox
 
@@ -68,4 +64,4 @@ Os nomes de repositório abaixo são propostas de rascunho neste pacote. Crie ou
 ## Contato
 
 - LinkedIn: [https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/](https://www.linkedin.com/in/vinicius-de-freitas-ventura-4ba64320a/)
-- E-mail: [EMAIL-TO-ADD]
+- E-mail: [viniciusfventura@gmail.com](mailto:viniciusfventura@gmail.com)
